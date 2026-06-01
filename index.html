@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrinho 2026 - Plantio Direto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cabeçalho / Navegação -->
+    <header>
+        <div class="logo">Agrinho <span>2026</span></div>
+        <nav>
+            <a href="#sobre">O Agrinho</a>
+            <a href="#plantio">Plantio Direto</a>
+            <a href="#pilares">Os 3 Pilares</a>
+            <a href="#simulador">Simulador</a>
+        </nav>
+    </header>
+
+    <!-- Banner Principal -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Plantio Direto: O Futuro da Agricultura Sustentável</h1>
+            <p>Inovação, preservação do solo e tecnologia no campo para o Agrinho 2026.</p>
+            <a href="#plantio" class="btn">Saber Mais</a>
+        </div>
+    </section>
+
+    <!-- Seção O Agrinho -->
+    <section id="sobre" class="container">
+        <h2>O Projeto Agrinho</h2>
+        <p>O Agrinho é o maior programa de responsabilidade social do Sistema FAEP/SENAR-PR. Em 2026, trazemos o foco para as práticas que protegem nossa terra e garantem o alimento do amanhã.</p>
+    </section>
+
+    <!-- Seção Plantio Direto -->
+    <section id="plantio" class="bg-light">
+        <div class="container">
+            <h2>O que é o Plantio Direto?</h2>
+            <p>É um sistema de manejo do solo onde a semente é colocada diretamente na terra não revolvida. O agricultor não usa arado ou grade, mantendo os restos da colheita anterior (palhada) cobrindo o solo.</p>
+        </div>
+    </section>
+
+    <!-- Seção Pilares -->
+    <section id="pilares" class="container">
+        <h2>Os 3 Pilares do Sistema</h2>
+        <div class="grid-pilares">
+            <div class="card">
+                <h3>1. Não Revolvimento</h3>
+                <p>O solo só é mexido na linha de plantio, preservando a estrutura da terra e seus micro-organismos.</p>
+            </div>
+            <div class="card">
+                <h3>2. Cobertura Permanente</h3>
+                <p>A palhada protege a terra contra a chuva, o sol forte e evita a erosão (perda de solo).</p>
+            </div>
+            <div class="card">
+                <h3>3. Rotação de Culturas</h3>
+                <p>Alternar os tipos de plantas na mesma área melhora a qualidade do solo e quebra o ciclo de pragas.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Interativa (JavaScript) -->
+    <section id="simulador" class="bg-light">
+        <div class="container simulador-box">
+            <h2>Simulador de Impacto Ambiental</h2>
+            <p>Descubra o benefício de adotar o Plantio Direto na sua propriedade fictícia!</p>
+            
+            <div class="form-group">
+                <label for="hectares">Tamanho da Área (em hectares):</label>
+                <input type="number" id="hectares" placeholder="Ex: 50" min="1">
+                <button onclick="calcularImpacto()">Calcular Benefício</button>
+            </div>
+
+            <div id="resultado" class="hidden">
+                <h3>Resultado Estimado por Ano:</h3>
+                <ul>
+                    <li>💧 Água economizada: <span id="agua">0</span> litros.</li>
+                    <li>🌱 Solo protegido contra erosão: <span id="solo">0</span> toneladas.</li>
+                    <li>🚜 Redução de combustível no trator: <span id="combustivel">0</span> litros.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>&copy; 2026 Projeto Agrinho - Tema: Plantio Direto. Desenvolvido para fins educativos.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
